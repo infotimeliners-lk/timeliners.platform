@@ -334,6 +334,8 @@ select:focus{outline:2px solid var(--ac);outline-offset:0;border-color:var(--ac)
 .auth-tabs{display:flex;background:var(--bg4);border-radius:var(--rlg);padding:.22rem;margin-bottom:1.6rem;gap:.2rem}
 .auth-tab{flex:1;padding:.46rem;border-radius:var(--r);border:none;background:transparent;font-size:.82rem;font-weight:500;color:var(--t2);transition:var(--tr)}
 .auth-tab.active{background:var(--ac);color:white;box-shadow:none}
+.auth-title{text-align:center;font-size:1.15rem;font-weight:700;color:var(--t1);margin-bottom:1.5rem}
+.nav-cta.nav-lo{background:var(--ac);color:#fff;font-weight:600;border-color:var(--ac)}.nav-cta.nav-lo:hover{background:var(--ac);border-color:var(--ac);filter:brightness(1.1)}
 .auth-ttl{font-size:1.1rem;font-weight:600;color:var(--t1);margin-bottom:.28rem}
 .auth-sub-txt{font-size:.78rem;color:var(--t2);margin-bottom:1.4rem;line-height:1.72}
 .auth-free-note{display:none}
@@ -1891,9 +1893,6 @@ img, video, iframe, canvas { max-width: 100%; }
   <div class="auth-box">
     <button class="auth-x" onclick="closeAuth()"><span data-nosnippet>×</span></button>
     <div class="auth-brand">TimeLiners</div>
-    <div class="auth-tabs">
-      <button class="auth-tab active" id="atab-in" onclick="switchAuthTab('in')">Log In</button>
-    </div>
     <div id="auth-err" class="auth-err"></div>
 
 
@@ -3559,7 +3558,7 @@ Page: `+location.href}catch{}window.open("https://wa.me/94783408001?text="+encod
 
 <!-- ══ NO NEW ACCOUNTS NOTICE ══ -->
 <div id="nosignup-overlay" onclick="if(event.target===this)closeNoSignupNotice(false)" style="position:fixed;inset:0;background:rgba(0,0,0,.75);backdrop-filter:blur(6px);z-index:4000;display:none;align-items:center;justify-content:center;padding:1rem">
-  <div class="auth-box" style="max-width:420px;animation:popIn .32s cubic-bezier(.34,1.56,.64,1)">
+  <div class="auth-box" style="max-width:420px;text-align:center;animation:popIn .32s cubic-bezier(.34,1.56,.64,1)">
     <button class="auth-x" onclick="closeNoSignupNotice(false)" aria-label="Close"><span data-nosnippet>×</span></button>
     <div class="auth-brand">TimeLiners</div>
     <div style="font-size:1.05rem;font-weight:700;color:var(--t1);margin-bottom:.8rem">Why can't I create an account?</div>
